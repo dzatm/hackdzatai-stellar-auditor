@@ -1,0 +1,2 @@
+[{"tx_hash": "10f1529468c011665d6c079b7b8db75a20660ddd273afa509ec3e672414ac306", "expect": {"memo_type": "hash"}},
+ {"tx_hash": "743607c74a25d553e94a8c7102c6c177bae27566b023141e100e9da06ae13c47", "expect": {"memo": "hackdzatai-payverify-1"}}]
